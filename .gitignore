@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.mpl/
+tmp/
+*.pyc
+*.env
+train-test.csv
+validation.csv
+december-chart-inputs.csv
+validation-predictions-template.csv
+.empty-sandbox-git/
+data/train_test.csv
+data/validation_predictions_template.csv
